@@ -10,6 +10,10 @@ import SwiftUI
 struct SelectionScreenView: View {
     var body: some View {
         VStack{
+            TextField( "Enter your name", text: .constant(""))
+                .textFieldStyle(.roundedBorder)
+                .foregroundStyle(.indigo)
+                .frame(width: 300, height: 50)
             Image("SelectionScreen1")
             NavigationLink("Choose") {
                 GreenHIllView()

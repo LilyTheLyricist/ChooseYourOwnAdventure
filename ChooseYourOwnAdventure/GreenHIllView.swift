@@ -12,11 +12,14 @@ struct GreenHIllView: View {
         VStack{
             Text("FIND SONIC!")
                 .font(.title)
-            ZStack{
+            HStack{
+                NavigationLink("<-- Go Back!!"){
+                    SelectionScreenView()
+                }
                 Image("Hill")
                     .resizable()
                     .scaledToFit()
-                NavigationLink("Go Right!!") {
+                NavigationLink("Go Right!! -->") {
                     IsThatSonicView()
                 }
                 

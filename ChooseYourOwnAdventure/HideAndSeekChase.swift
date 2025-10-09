@@ -9,7 +9,14 @@ import SwiftUI
 
 struct HideAndSeekChase: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack{
+            Text("Run!")
+            Image("HideAndSeekChase")
+                .resizable()
+                .scaledToFit()
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(.red)
     }
 }
 
